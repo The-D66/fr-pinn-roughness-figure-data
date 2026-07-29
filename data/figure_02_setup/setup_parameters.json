@@ -1,0 +1,23 @@
+{
+  "channel": {
+    "length_m": 10000.0,
+    "width_m": 15.0,
+    "bed_slope": 0.001,
+    "background_manning_n": 0.03
+  },
+  "roughness_anomaly": {
+    "shape": "gaussian",
+    "amplitude": 0.05,
+    "center_m": 4200.0,
+    "width_m": 300.0
+  },
+  "inflow": {
+    "steady_discharge_m3_s": 20.0,
+    "simulation_duration_s": 10800.0,
+    "training_window_s": [3600.0, 10800.0],
+    "formula": "Q_in(t') = 20 + 10 sin(2 pi t'/T_sim) (T_sim - t')/T_sim"
+  },
+  "figure_files": [
+    "figure_02_numerical_setup.png"
+  ]
+}
