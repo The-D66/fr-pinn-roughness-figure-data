@@ -1,0 +1,447 @@
+id,method,action,seed,input_case,truth,outputs
+fr_g_extreme_s42,FR-PINN,repeat,42,fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. 8, Fig. S1, Fig. S5, Table S6, Table S8, Table S9, Table S10, Table S11, Section S3.1 (GN), Section S4.6 (five seeds)"
+fr_g_extreme_s43,FR-PINN,repeat,43,fr_g_extreme_s43,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. 8, Fig. S5, Table S8, Table S9, Table S10, Table S11, Section S3.1 (GN), Section S4.6 (five seeds)"
+fr_g_extreme_s44,FR-PINN,repeat,44,fr_g_extreme_s44,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. 8, Fig. S5, Table S8, Table S10, Table S11, Section S3.1 (GN), Section S4.6 (five seeds)"
+fr_g_sharp_s42,FR-PINN,repeat,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S1, Fig. S5, Table S5, Table S6, Table S8, Table S9, Table S10, Section S3.1 (GN)"
+fr_g_sharp_s43,FR-PINN,repeat,43,fr_g_sharp_s43,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S9, Table S10, Section S3.1 (GN)"
+fr_g_sharp_s44,FR-PINN,repeat,44,fr_g_sharp_s44,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_extreme_s42,FR-PINN,repeat,42,fr_s_extreme_s42,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S5, Table S6, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_extreme_s43,FR-PINN,repeat,43,fr_s_extreme_s43,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_extreme_s44,FR-PINN,repeat,44,fr_s_extreme_s44,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_sharp_s42,FR-PINN,repeat,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S5, Table S5, Table S6, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_sharp_s43,FR-PINN,repeat,43,fr_s_sharp_s43,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_sharp_s44,FR-PINN,repeat,44,fr_s_sharp_s44,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_g_extreme_s48,FR-PINN,repeat,48,fr_g_extreme_s48,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN), Section S4.6 (five seeds)"
+fr_g_extreme_s49,FR-PINN,repeat,49,fr_g_extreme_s49,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN), Section S4.6 (five seeds)"
+fr_g_flat_s42,FR-PINN,repeat,42,fr_g_flat_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S1, Fig. S5, Table S5, Table S6, Table S8, Table S9, Table S10, Section S3.1 (GN)"
+fr_g_flat_s43,FR-PINN,repeat,43,fr_g_flat_s43,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S9, Table S10, Section S3.1 (GN)"
+fr_g_flat_s44,FR-PINN,repeat,44,fr_g_flat_s44,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_g_flat_s48,FR-PINN,repeat,48,fr_g_flat_s48,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_g_flat_s49,FR-PINN,repeat,49,fr_g_flat_s49,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_g_sharp_s48,FR-PINN,repeat,48,fr_g_sharp_s48,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_g_sharp_s49,FR-PINN,repeat,49,fr_g_sharp_s49,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_g_standard_s42,FR-PINN,repeat,42,fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 1, Fig. 4, Fig. 6, Fig. 7, Fig. 8, Fig. 9, Fig. S1, Fig. S5, Table 3, Table S5, Table S6, Table S8, Table S9, Table S10, Table S11, Section S3.1 (GN), Section S4.2 (controls), Section S4.6 (five seeds)"
+fr_g_standard_s43,FR-PINN,repeat,43,fr_g_standard_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. 7, Fig. 8, Fig. 9, Fig. S5, Table S8, Table S9, Table S10, Table S11, Section S3.1 (GN), Section S4.2 (controls), Section S4.6 (five seeds)"
+fr_g_standard_s44,FR-PINN,repeat,44,fr_g_standard_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. 7, Fig. 8, Fig. 9, Fig. S5, Table S8, Table S10, Table S11, Section S3.1 (GN), Section S4.2 (controls), Section S4.6 (five seeds)"
+fr_g_standard_s48,FR-PINN,repeat,48,fr_g_standard_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. 7, Fig. 9, Fig. S5, Table S8, Table S10, Section S3.1 (GN), Section S4.2 (controls), Section S4.6 (five seeds)"
+fr_g_standard_s49,FR-PINN,repeat,49,fr_g_standard_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. 7, Fig. 9, Fig. S5, Table S8, Table S10, Section S3.1 (GN), Section S4.2 (controls), Section S4.6 (five seeds)"
+fr_s_extreme_s48,FR-PINN,repeat,48,fr_s_extreme_s48,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_extreme_s49,FR-PINN,repeat,49,fr_s_extreme_s49,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_flat_s42,FR-PINN,repeat,42,fr_s_flat_s42,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S5, Table S5, Table S6, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_flat_s43,FR-PINN,repeat,43,fr_s_flat_s43,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_flat_s44,FR-PINN,repeat,44,fr_s_flat_s44,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_flat_s48,FR-PINN,repeat,48,fr_s_flat_s48,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_flat_s49,FR-PINN,repeat,49,fr_s_flat_s49,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_sharp_s48,FR-PINN,repeat,48,fr_s_sharp_s48,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_sharp_s49,FR-PINN,repeat,49,fr_s_sharp_s49,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_standard_s42,FR-PINN,repeat,42,fr_s_standard_s42,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S5, Table S5, Table S6, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_standard_s43,FR-PINN,repeat,43,fr_s_standard_s43,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_standard_s44,FR-PINN,repeat,44,fr_s_standard_s44,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_standard_s48,FR-PINN,repeat,48,fr_s_standard_s48,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+fr_s_standard_s49,FR-PINN,repeat,49,fr_s_standard_s49,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 4 (timing), Fig. 6, Fig. S5, Table S8, Table S10, Section S3.1 (GN)"
+es_g_extreme_s42,ES-MDA,repeat,42,fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_extreme_s43,ES-MDA,repeat,43,fr_g_extreme_s43,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_extreme_s44,ES-MDA,repeat,44,fr_g_extreme_s44,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_extreme_s48,ES-MDA,repeat,48,fr_g_extreme_s48,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_extreme_s49,ES-MDA,repeat,49,fr_g_extreme_s49,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_flat_s42,ES-MDA,repeat,42,fr_g_flat_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_flat_s43,ES-MDA,repeat,43,fr_g_flat_s43,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_flat_s44,ES-MDA,repeat,44,fr_g_flat_s44,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_flat_s48,ES-MDA,repeat,48,fr_g_flat_s48,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_flat_s49,ES-MDA,repeat,49,fr_g_flat_s49,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_sharp_s42,ES-MDA,repeat,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_sharp_s43,ES-MDA,repeat,43,fr_g_sharp_s43,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_sharp_s44,ES-MDA,repeat,44,fr_g_sharp_s44,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_sharp_s48,ES-MDA,repeat,48,fr_g_sharp_s48,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_sharp_s49,ES-MDA,repeat,49,fr_g_sharp_s49,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_standard_s42,ES-MDA,repeat,42,fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_standard_s43,ES-MDA,repeat,43,fr_g_standard_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_standard_s44,ES-MDA,repeat,44,fr_g_standard_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_standard_s48,ES-MDA,repeat,48,fr_g_standard_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_g_standard_s49,ES-MDA,repeat,49,fr_g_standard_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_extreme_s42,ES-MDA,repeat,42,fr_s_extreme_s42,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_extreme_s43,ES-MDA,repeat,43,fr_s_extreme_s43,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_extreme_s44,ES-MDA,repeat,44,fr_s_extreme_s44,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_extreme_s48,ES-MDA,repeat,48,fr_s_extreme_s48,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_extreme_s49,ES-MDA,repeat,49,fr_s_extreme_s49,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_flat_s42,ES-MDA,repeat,42,fr_s_flat_s42,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_flat_s43,ES-MDA,repeat,43,fr_s_flat_s43,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_flat_s44,ES-MDA,repeat,44,fr_s_flat_s44,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_flat_s48,ES-MDA,repeat,48,fr_s_flat_s48,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_flat_s49,ES-MDA,repeat,49,fr_s_flat_s49,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_sharp_s42,ES-MDA,repeat,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_sharp_s43,ES-MDA,repeat,43,fr_s_sharp_s43,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_sharp_s44,ES-MDA,repeat,44,fr_s_sharp_s44,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_sharp_s48,ES-MDA,repeat,48,fr_s_sharp_s48,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_sharp_s49,ES-MDA,repeat,49,fr_s_sharp_s49,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_standard_s42,ES-MDA,repeat,42,fr_s_standard_s42,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_standard_s43,ES-MDA,repeat,43,fr_s_standard_s43,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_standard_s44,ES-MDA,repeat,44,fr_s_standard_s44,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_standard_s48,ES-MDA,repeat,48,fr_s_standard_s48,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+es_s_standard_s49,ES-MDA,repeat,49,fr_s_standard_s49,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+var_g_extreme_s42,4D-Var,repeat,42,fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S7, Table S8, Table S10"
+var_g_extreme_s43,4D-Var,repeat,43,fr_g_extreme_s43,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_extreme_s44,4D-Var,repeat,44,fr_g_extreme_s44,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_extreme_s48,4D-Var,repeat,48,fr_g_extreme_s48,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_extreme_s49,4D-Var,repeat,49,fr_g_extreme_s49,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_flat_s42,4D-Var,repeat,42,fr_g_flat_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_flat_s43,4D-Var,repeat,43,fr_g_flat_s43,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_flat_s44,4D-Var,repeat,44,fr_g_flat_s44,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_flat_s48,4D-Var,repeat,48,fr_g_flat_s48,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_flat_s49,4D-Var,repeat,49,fr_g_flat_s49,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_sharp_s42,4D-Var,repeat,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S7, Table S8, Table S10"
+var_g_sharp_s43,4D-Var,repeat,43,fr_g_sharp_s43,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_sharp_s44,4D-Var,repeat,44,fr_g_sharp_s44,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_sharp_s48,4D-Var,repeat,48,fr_g_sharp_s48,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_sharp_s49,4D-Var,repeat,49,fr_g_sharp_s49,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_standard_s42,4D-Var,repeat,42,fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S8, Table S10"
+var_g_standard_s43,4D-Var,repeat,43,fr_g_standard_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_standard_s44,4D-Var,repeat,44,fr_g_standard_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_standard_s48,4D-Var,repeat,48,fr_g_standard_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_g_standard_s49,4D-Var,repeat,49,fr_g_standard_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_extreme_s42,4D-Var,repeat,42,fr_s_extreme_s42,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S7, Table S8, Table S10"
+var_s_extreme_s43,4D-Var,repeat,43,fr_s_extreme_s43,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_extreme_s44,4D-Var,repeat,44,fr_s_extreme_s44,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_extreme_s48,4D-Var,repeat,48,fr_s_extreme_s48,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_extreme_s49,4D-Var,repeat,49,fr_s_extreme_s49,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_flat_s42,4D-Var,repeat,42,fr_s_flat_s42,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_flat_s43,4D-Var,repeat,43,fr_s_flat_s43,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_flat_s44,4D-Var,repeat,44,fr_s_flat_s44,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_flat_s48,4D-Var,repeat,48,fr_s_flat_s48,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_flat_s49,4D-Var,repeat,49,fr_s_flat_s49,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_sharp_s42,4D-Var,repeat,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S2, Table S7, Table S8, Table S10"
+var_s_sharp_s43,4D-Var,repeat,43,fr_s_sharp_s43,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_sharp_s44,4D-Var,repeat,44,fr_s_sharp_s44,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_sharp_s48,4D-Var,repeat,48,fr_s_sharp_s48,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_sharp_s49,4D-Var,repeat,49,fr_s_sharp_s49,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_standard_s42,4D-Var,repeat,42,fr_s_standard_s42,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_standard_s43,4D-Var,repeat,43,fr_s_standard_s43,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_standard_s44,4D-Var,repeat,44,fr_s_standard_s44,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_standard_s48,4D-Var,repeat,48,fr_s_standard_s48,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+var_s_standard_s49,4D-Var,repeat,49,fr_s_standard_s49,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Table S8, Table S10"
+fr_posmu1000p00_s42,FR-PINN,repeat,42,fr_posmu1000p00_s42,pyclaw_solution_g_stdpos_A0p050_mu1000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1000p00_s43,FR-PINN,repeat,43,fr_posmu1000p00_s43,pyclaw_solution_g_stdpos_A0p050_mu1000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1000p00_s44,FR-PINN,repeat,44,fr_posmu1000p00_s44,pyclaw_solution_g_stdpos_A0p050_mu1000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1000p00_s48,FR-PINN,repeat,48,fr_posmu1000p00_s48,pyclaw_solution_g_stdpos_A0p050_mu1000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1000p00_s49,FR-PINN,repeat,49,fr_posmu1000p00_s49,pyclaw_solution_g_stdpos_A0p050_mu1000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1150p00_s42,FR-PINN,repeat,42,fr_posmu1150p00_s42,pyclaw_solution_g_stdpos_A0p050_mu1150p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1150p00_s43,FR-PINN,repeat,43,fr_posmu1150p00_s43,pyclaw_solution_g_stdpos_A0p050_mu1150p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1150p00_s44,FR-PINN,repeat,44,fr_posmu1150p00_s44,pyclaw_solution_g_stdpos_A0p050_mu1150p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1150p00_s48,FR-PINN,repeat,48,fr_posmu1150p00_s48,pyclaw_solution_g_stdpos_A0p050_mu1150p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1150p00_s49,FR-PINN,repeat,49,fr_posmu1150p00_s49,pyclaw_solution_g_stdpos_A0p050_mu1150p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1400p00_s42,FR-PINN,repeat,42,fr_posmu1400p00_s42,pyclaw_solution_g_stdpos_A0p050_mu1400p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1400p00_s43,FR-PINN,repeat,43,fr_posmu1400p00_s43,pyclaw_solution_g_stdpos_A0p050_mu1400p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1400p00_s44,FR-PINN,repeat,44,fr_posmu1400p00_s44,pyclaw_solution_g_stdpos_A0p050_mu1400p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1400p00_s48,FR-PINN,repeat,48,fr_posmu1400p00_s48,pyclaw_solution_g_stdpos_A0p050_mu1400p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu1400p00_s49,FR-PINN,repeat,49,fr_posmu1400p00_s49,pyclaw_solution_g_stdpos_A0p050_mu1400p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu2360p68_s42,FR-PINN,repeat,42,fr_posmu2360p68_s42,pyclaw_solution_g_stdpos_A0p050_mu2360p68_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu2360p68_s43,FR-PINN,repeat,43,fr_posmu2360p68_s43,pyclaw_solution_g_stdpos_A0p050_mu2360p68_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu2360p68_s44,FR-PINN,repeat,44,fr_posmu2360p68_s44,pyclaw_solution_g_stdpos_A0p050_mu2360p68_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu2360p68_s48,FR-PINN,repeat,48,fr_posmu2360p68_s48,pyclaw_solution_g_stdpos_A0p050_mu2360p68_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu2360p68_s49,FR-PINN,repeat,49,fr_posmu2360p68_s49,pyclaw_solution_g_stdpos_A0p050_mu2360p68_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu2500p00_s42,FR-PINN,repeat,42,fr_posmu2500p00_s42,pyclaw_solution_g_stdpos_A0p050_mu2500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu2500p00_s43,FR-PINN,repeat,43,fr_posmu2500p00_s43,pyclaw_solution_g_stdpos_A0p050_mu2500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu2500p00_s44,FR-PINN,repeat,44,fr_posmu2500p00_s44,pyclaw_solution_g_stdpos_A0p050_mu2500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu2500p00_s48,FR-PINN,repeat,48,fr_posmu2500p00_s48,pyclaw_solution_g_stdpos_A0p050_mu2500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu2500p00_s49,FR-PINN,repeat,49,fr_posmu2500p00_s49,pyclaw_solution_g_stdpos_A0p050_mu2500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu3000p00_s42,FR-PINN,repeat,42,fr_posmu3000p00_s42,pyclaw_solution_g_stdpos_A0p050_mu3000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu3000p00_s43,FR-PINN,repeat,43,fr_posmu3000p00_s43,pyclaw_solution_g_stdpos_A0p050_mu3000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu3000p00_s44,FR-PINN,repeat,44,fr_posmu3000p00_s44,pyclaw_solution_g_stdpos_A0p050_mu3000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu3000p00_s48,FR-PINN,repeat,48,fr_posmu3000p00_s48,pyclaw_solution_g_stdpos_A0p050_mu3000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu3000p00_s49,FR-PINN,repeat,49,fr_posmu3000p00_s49,pyclaw_solution_g_stdpos_A0p050_mu3000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu4721p36_s42,FR-PINN,repeat,42,fr_posmu4721p36_s42,pyclaw_solution_g_stdpos_A0p050_mu4721p36_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu4721p36_s43,FR-PINN,repeat,43,fr_posmu4721p36_s43,pyclaw_solution_g_stdpos_A0p050_mu4721p36_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu4721p36_s44,FR-PINN,repeat,44,fr_posmu4721p36_s44,pyclaw_solution_g_stdpos_A0p050_mu4721p36_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu4721p36_s48,FR-PINN,repeat,48,fr_posmu4721p36_s48,pyclaw_solution_g_stdpos_A0p050_mu4721p36_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu4721p36_s49,FR-PINN,repeat,49,fr_posmu4721p36_s49,pyclaw_solution_g_stdpos_A0p050_mu4721p36_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu500p00_s42,FR-PINN,repeat,42,fr_posmu500p00_s42,pyclaw_solution_g_stdpos_A0p050_mu500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu500p00_s43,FR-PINN,repeat,43,fr_posmu500p00_s43,pyclaw_solution_g_stdpos_A0p050_mu500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu500p00_s44,FR-PINN,repeat,44,fr_posmu500p00_s44,pyclaw_solution_g_stdpos_A0p050_mu500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu500p00_s48,FR-PINN,repeat,48,fr_posmu500p00_s48,pyclaw_solution_g_stdpos_A0p050_mu500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu500p00_s49,FR-PINN,repeat,49,fr_posmu500p00_s49,pyclaw_solution_g_stdpos_A0p050_mu500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu6180p34_s42,FR-PINN,repeat,42,fr_posmu6180p34_s42,pyclaw_solution_g_stdpos_A0p050_mu6180p34_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu6180p34_s43,FR-PINN,repeat,43,fr_posmu6180p34_s43,pyclaw_solution_g_stdpos_A0p050_mu6180p34_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu6180p34_s44,FR-PINN,repeat,44,fr_posmu6180p34_s44,pyclaw_solution_g_stdpos_A0p050_mu6180p34_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu6180p34_s48,FR-PINN,repeat,48,fr_posmu6180p34_s48,pyclaw_solution_g_stdpos_A0p050_mu6180p34_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu6180p34_s49,FR-PINN,repeat,49,fr_posmu6180p34_s49,pyclaw_solution_g_stdpos_A0p050_mu6180p34_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu6750p00_s42,FR-PINN,repeat,42,fr_posmu6750p00_s42,pyclaw_solution_g_as_A0p050_mu6750p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu6750p00_s43,FR-PINN,repeat,43,fr_posmu6750p00_s43,pyclaw_solution_g_as_A0p050_mu6750p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu6750p00_s44,FR-PINN,repeat,44,fr_posmu6750p00_s44,pyclaw_solution_g_as_A0p050_mu6750p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu6750p00_s48,FR-PINN,repeat,48,fr_posmu6750p00_s48,pyclaw_solution_g_as_A0p050_mu6750p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu6750p00_s49,FR-PINN,repeat,49,fr_posmu6750p00_s49,pyclaw_solution_g_as_A0p050_mu6750p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu7500p00_s42,FR-PINN,repeat,42,fr_posmu7500p00_s42,pyclaw_solution_g_as_A0p050_mu7500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu7500p00_s43,FR-PINN,repeat,43,fr_posmu7500p00_s43,pyclaw_solution_g_as_A0p050_mu7500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu7500p00_s44,FR-PINN,repeat,44,fr_posmu7500p00_s44,pyclaw_solution_g_as_A0p050_mu7500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu7500p00_s48,FR-PINN,repeat,48,fr_posmu7500p00_s48,pyclaw_solution_g_as_A0p050_mu7500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu7500p00_s49,FR-PINN,repeat,49,fr_posmu7500p00_s49,pyclaw_solution_g_as_A0p050_mu7500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8000p00_s42,FR-PINN,repeat,42,fr_posmu8000p00_s42,pyclaw_solution_g_as_A0p050_mu8000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8000p00_s43,FR-PINN,repeat,43,fr_posmu8000p00_s43,pyclaw_solution_g_as_A0p050_mu8000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8000p00_s44,FR-PINN,repeat,44,fr_posmu8000p00_s44,pyclaw_solution_g_as_A0p050_mu8000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8000p00_s48,FR-PINN,repeat,48,fr_posmu8000p00_s48,pyclaw_solution_g_as_A0p050_mu8000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8000p00_s49,FR-PINN,repeat,49,fr_posmu8000p00_s49,pyclaw_solution_g_as_A0p050_mu8000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8541p02_s42,FR-PINN,repeat,42,fr_posmu8541p02_s42,pyclaw_solution_g_stdpos_A0p050_mu8541p02_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8541p02_s43,FR-PINN,repeat,43,fr_posmu8541p02_s43,pyclaw_solution_g_stdpos_A0p050_mu8541p02_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8541p02_s44,FR-PINN,repeat,44,fr_posmu8541p02_s44,pyclaw_solution_g_stdpos_A0p050_mu8541p02_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8541p02_s48,FR-PINN,repeat,48,fr_posmu8541p02_s48,pyclaw_solution_g_stdpos_A0p050_mu8541p02_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8541p02_s49,FR-PINN,repeat,49,fr_posmu8541p02_s49,pyclaw_solution_g_stdpos_A0p050_mu8541p02_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8600p00_s42,FR-PINN,repeat,42,fr_posmu8600p00_s42,pyclaw_solution_g_stdpos_A0p050_mu8600p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8600p00_s43,FR-PINN,repeat,43,fr_posmu8600p00_s43,pyclaw_solution_g_stdpos_A0p050_mu8600p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8600p00_s44,FR-PINN,repeat,44,fr_posmu8600p00_s44,pyclaw_solution_g_stdpos_A0p050_mu8600p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8600p00_s48,FR-PINN,repeat,48,fr_posmu8600p00_s48,pyclaw_solution_g_stdpos_A0p050_mu8600p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu8600p00_s49,FR-PINN,repeat,49,fr_posmu8600p00_s49,pyclaw_solution_g_stdpos_A0p050_mu8600p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu9000p00_s42,FR-PINN,repeat,42,fr_posmu9000p00_s42,pyclaw_solution_g_stdpos_A0p050_mu9000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu9000p00_s43,FR-PINN,repeat,43,fr_posmu9000p00_s43,pyclaw_solution_g_stdpos_A0p050_mu9000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu9000p00_s44,FR-PINN,repeat,44,fr_posmu9000p00_s44,pyclaw_solution_g_stdpos_A0p050_mu9000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu9000p00_s48,FR-PINN,repeat,48,fr_posmu9000p00_s48,pyclaw_solution_g_stdpos_A0p050_mu9000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu9000p00_s49,FR-PINN,repeat,49,fr_posmu9000p00_s49,pyclaw_solution_g_stdpos_A0p050_mu9000p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu901p70_s42,FR-PINN,repeat,42,fr_posmu901p70_s42,pyclaw_solution_g_stdpos_A0p050_mu901p70_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu901p70_s43,FR-PINN,repeat,43,fr_posmu901p70_s43,pyclaw_solution_g_stdpos_A0p050_mu901p70_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu901p70_s44,FR-PINN,repeat,44,fr_posmu901p70_s44,pyclaw_solution_g_stdpos_A0p050_mu901p70_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu901p70_s48,FR-PINN,repeat,48,fr_posmu901p70_s48,pyclaw_solution_g_stdpos_A0p050_mu901p70_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu901p70_s49,FR-PINN,repeat,49,fr_posmu901p70_s49,pyclaw_solution_g_stdpos_A0p050_mu901p70_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu9500p00_s42,FR-PINN,repeat,42,fr_posmu9500p00_s42,pyclaw_solution_g_stdpos_A0p050_mu9500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu9500p00_s43,FR-PINN,repeat,43,fr_posmu9500p00_s43,pyclaw_solution_g_stdpos_A0p050_mu9500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu9500p00_s44,FR-PINN,repeat,44,fr_posmu9500p00_s44,pyclaw_solution_g_stdpos_A0p050_mu9500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu9500p00_s48,FR-PINN,repeat,48,fr_posmu9500p00_s48,pyclaw_solution_g_stdpos_A0p050_mu9500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_posmu9500p00_s49,FR-PINN,repeat,49,fr_posmu9500p00_s49,pyclaw_solution_g_stdpos_A0p050_mu9500p00_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 7, Fig. 9"
+fr_nmA0p020_sg100_s42,FR-PINN,repeat,42,fr_nmA0p020_sg100_s42,pyclaw_solution_g_as_A0p020_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p020_sg100_s43,FR-PINN,repeat,43,fr_nmA0p020_sg100_s43,pyclaw_solution_g_as_A0p020_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p020_sg100_s44,FR-PINN,repeat,44,fr_nmA0p020_sg100_s44,pyclaw_solution_g_as_A0p020_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p020_sg20_s42,FR-PINN,repeat,42,fr_nmA0p020_sg20_s42,pyclaw_solution_g_as_A0p020_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p020_sg20_s43,FR-PINN,repeat,43,fr_nmA0p020_sg20_s43,pyclaw_solution_g_as_A0p020_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p020_sg20_s44,FR-PINN,repeat,44,fr_nmA0p020_sg20_s44,pyclaw_solution_g_as_A0p020_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p020_sg300_s42,FR-PINN,repeat,42,fr_nmA0p020_sg300_s42,pyclaw_solution_g_as_A0p020_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p020_sg300_s43,FR-PINN,repeat,43,fr_nmA0p020_sg300_s43,pyclaw_solution_g_as_A0p020_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p020_sg300_s44,FR-PINN,repeat,44,fr_nmA0p020_sg300_s44,pyclaw_solution_g_as_A0p020_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p050_sg1000_s42,FR-PINN,repeat,42,fr_nmA0p050_sg1000_s42,pyclaw_solution_g_as_A0p050_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p050_sg1000_s43,FR-PINN,repeat,43,fr_nmA0p050_sg1000_s43,pyclaw_solution_g_as_A0p050_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p050_sg1000_s44,FR-PINN,repeat,44,fr_nmA0p050_sg1000_s44,pyclaw_solution_g_as_A0p050_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p050_sg100_s42,FR-PINN,repeat,42,fr_nmA0p050_sg100_s42,pyclaw_solution_g_as_A0p050_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p050_sg100_s43,FR-PINN,repeat,43,fr_nmA0p050_sg100_s43,pyclaw_solution_g_as_A0p050_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p050_sg100_s44,FR-PINN,repeat,44,fr_nmA0p050_sg100_s44,pyclaw_solution_g_as_A0p050_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p050_sg20_s42,FR-PINN,repeat,42,fr_nmA0p050_sg20_s42,pyclaw_solution_g_as_A0p050_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p050_sg20_s43,FR-PINN,repeat,43,fr_nmA0p050_sg20_s43,pyclaw_solution_g_as_A0p050_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p050_sg20_s44,FR-PINN,repeat,44,fr_nmA0p050_sg20_s44,pyclaw_solution_g_as_A0p050_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p080_sg1000_s42,FR-PINN,repeat,42,fr_nmA0p080_sg1000_s42,pyclaw_solution_g_as_A0p080_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p080_sg1000_s43,FR-PINN,repeat,43,fr_nmA0p080_sg1000_s43,pyclaw_solution_g_as_A0p080_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p080_sg1000_s44,FR-PINN,repeat,44,fr_nmA0p080_sg1000_s44,pyclaw_solution_g_as_A0p080_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p080_sg20_s42,FR-PINN,repeat,42,fr_nmA0p080_sg20_s42,pyclaw_solution_g_as_A0p080_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p080_sg20_s43,FR-PINN,repeat,43,fr_nmA0p080_sg20_s43,pyclaw_solution_g_as_A0p080_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p080_sg20_s44,FR-PINN,repeat,44,fr_nmA0p080_sg20_s44,pyclaw_solution_g_as_A0p080_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p080_sg300_s42,FR-PINN,repeat,42,fr_nmA0p080_sg300_s42,pyclaw_solution_g_as_A0p080_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p080_sg300_s43,FR-PINN,repeat,43,fr_nmA0p080_sg300_s43,pyclaw_solution_g_as_A0p080_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p080_sg300_s44,FR-PINN,repeat,44,fr_nmA0p080_sg300_s44,pyclaw_solution_g_as_A0p080_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p120_sg1000_s42,FR-PINN,repeat,42,fr_nmA0p120_sg1000_s42,pyclaw_solution_g_as_A0p120_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p120_sg1000_s43,FR-PINN,repeat,43,fr_nmA0p120_sg1000_s43,pyclaw_solution_g_as_A0p120_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p120_sg1000_s44,FR-PINN,repeat,44,fr_nmA0p120_sg1000_s44,pyclaw_solution_g_as_A0p120_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p120_sg100_s42,FR-PINN,repeat,42,fr_nmA0p120_sg100_s42,pyclaw_solution_g_as_A0p120_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p120_sg100_s43,FR-PINN,repeat,43,fr_nmA0p120_sg100_s43,pyclaw_solution_g_as_A0p120_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p120_sg100_s44,FR-PINN,repeat,44,fr_nmA0p120_sg100_s44,pyclaw_solution_g_as_A0p120_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p120_sg300_s42,FR-PINN,repeat,42,fr_nmA0p120_sg300_s42,pyclaw_solution_g_as_A0p120_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p120_sg300_s43,FR-PINN,repeat,43,fr_nmA0p120_sg300_s43,pyclaw_solution_g_as_A0p120_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_nmA0p120_sg300_s44,FR-PINN,repeat,44,fr_nmA0p120_sg300_s44,pyclaw_solution_g_as_A0p120_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S9
+fr_u2a_g_flat_tv0_s42,FR-PINN,repeat,42,fr_u2a_g_flat_tv0_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_u2a_g_flat_tv0p05_s42,FR-PINN,repeat,42,fr_u2a_g_flat_tv0p05_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_u2a_g_std_kw10_s42,FR-PINN,repeat,42,fr_u2a_g_std_kw10_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_u2a_g_std_kw1_s42,FR-PINN,repeat,42,fr_u2a_g_std_kw1_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_u2a_g_std_kw20_s42,FR-PINN,repeat,42,fr_u2a_g_std_kw20_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_u2a_g_std_tv0_s42,FR-PINN,repeat,42,fr_u2a_g_std_tv0_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_u2a_g_std_tv0p05_s42,FR-PINN,repeat,42,fr_u2a_g_std_tv0p05_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_u2a_sq_std_kw10_s42,FR-PINN,repeat,42,fr_u2a_sq_std_kw10_s42,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S5
+fr_u2a_sq_std_kw1_s42,FR-PINN,repeat,42,fr_u2a_sq_std_kw1_s42,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S5
+fr_u2a_sq_std_kw20_s42,FR-PINN,repeat,42,fr_u2a_sq_std_kw20_s42,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S5
+fr_u2b_b_a001_g_std_s42,FR-PINN,repeat,42,fr_u2b_b_a001_g_std_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fr_u2b_b_a010_g_std_s42,FR-PINN,repeat,42,fr_u2b_b_a010_g_std_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fr_u2b_b_a100_g_std_s42,FR-PINN,repeat,42,fr_u2b_b_a100_g_std_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth1_ffe_s42,Forward,repeat,42,fwd_depth1_ffe_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth1_ffe_s43,Forward,repeat,43,fwd_depth1_ffe_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth1_ffe_s44,Forward,repeat,44,fwd_depth1_ffe_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth1_ffe_s48,Forward,repeat,48,fwd_depth1_ffe_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth1_ffe_s49,Forward,repeat,49,fwd_depth1_ffe_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth1_raw_s42,Forward,repeat,42,fwd_depth1_raw_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth1_raw_s43,Forward,repeat,43,fwd_depth1_raw_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth1_raw_s44,Forward,repeat,44,fwd_depth1_raw_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth1_raw_s48,Forward,repeat,48,fwd_depth1_raw_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth1_raw_s49,Forward,repeat,49,fwd_depth1_raw_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth2_ffe_s42,Forward,repeat,42,fwd_depth2_ffe_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth2_ffe_s43,Forward,repeat,43,fwd_depth2_ffe_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth2_ffe_s44,Forward,repeat,44,fwd_depth2_ffe_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth2_ffe_s48,Forward,repeat,48,fwd_depth2_ffe_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth2_ffe_s49,Forward,repeat,49,fwd_depth2_ffe_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth2_raw_s42,Forward,repeat,42,fwd_depth2_raw_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth2_raw_s43,Forward,repeat,43,fwd_depth2_raw_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth2_raw_s44,Forward,repeat,44,fwd_depth2_raw_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth2_raw_s48,Forward,repeat,48,fwd_depth2_raw_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth2_raw_s49,Forward,repeat,49,fwd_depth2_raw_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth4_ffe_s42,Forward,repeat,42,fwd_depth4_ffe_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 3, Fig. 9, Table 2, Table S2"
+fwd_depth4_ffe_s43,Forward,repeat,43,fwd_depth4_ffe_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth4_ffe_s44,Forward,repeat,44,fwd_depth4_ffe_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth4_ffe_s48,Forward,repeat,48,fwd_depth4_ffe_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth4_ffe_s49,Forward,repeat,49,fwd_depth4_ffe_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth4_raw_s42,Forward,repeat,42,fwd_depth4_raw_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth4_raw_s43,Forward,repeat,43,fwd_depth4_raw_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth4_raw_s44,Forward,repeat,44,fwd_depth4_raw_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth4_raw_s48,Forward,repeat,48,fwd_depth4_raw_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+fwd_depth4_raw_s49,Forward,repeat,49,fwd_depth4_raw_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. 9
+es_g_extreme_s42_c2,ES-MDA,repeat,42,fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_extreme_s43_c2,ES-MDA,repeat,43,fr_g_extreme_s43,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_extreme_s44_c2,ES-MDA,repeat,44,fr_g_extreme_s44,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_extreme_s48_c2,ES-MDA,repeat,48,fr_g_extreme_s48,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_extreme_s49_c2,ES-MDA,repeat,49,fr_g_extreme_s49,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_flat_s42_c2,ES-MDA,repeat,42,fr_g_flat_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_flat_s43_c2,ES-MDA,repeat,43,fr_g_flat_s43,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_flat_s44_c2,ES-MDA,repeat,44,fr_g_flat_s44,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_flat_s48_c2,ES-MDA,repeat,48,fr_g_flat_s48,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_flat_s49_c2,ES-MDA,repeat,49,fr_g_flat_s49,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_sharp_s42_c2,ES-MDA,repeat,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_sharp_s43_c2,ES-MDA,repeat,43,fr_g_sharp_s43,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_sharp_s44_c2,ES-MDA,repeat,44,fr_g_sharp_s44,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_sharp_s48_c2,ES-MDA,repeat,48,fr_g_sharp_s48,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_sharp_s49_c2,ES-MDA,repeat,49,fr_g_sharp_s49,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_standard_s42_c2,ES-MDA,repeat,42,fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_standard_s43_c2,ES-MDA,repeat,43,fr_g_standard_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_standard_s44_c2,ES-MDA,repeat,44,fr_g_standard_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_standard_s48_c2,ES-MDA,repeat,48,fr_g_standard_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_g_standard_s49_c2,ES-MDA,repeat,49,fr_g_standard_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_extreme_s42_c2,ES-MDA,repeat,42,fr_s_extreme_s42,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_extreme_s43_c2,ES-MDA,repeat,43,fr_s_extreme_s43,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_extreme_s44_c2,ES-MDA,repeat,44,fr_s_extreme_s44,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_extreme_s48_c2,ES-MDA,repeat,48,fr_s_extreme_s48,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_extreme_s49_c2,ES-MDA,repeat,49,fr_s_extreme_s49,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_flat_s42_c2,ES-MDA,repeat,42,fr_s_flat_s42,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_flat_s43_c2,ES-MDA,repeat,43,fr_s_flat_s43,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_flat_s44_c2,ES-MDA,repeat,44,fr_s_flat_s44,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_flat_s48_c2,ES-MDA,repeat,48,fr_s_flat_s48,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_flat_s49_c2,ES-MDA,repeat,49,fr_s_flat_s49,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_sharp_s42_c2,ES-MDA,repeat,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_sharp_s43_c2,ES-MDA,repeat,43,fr_s_sharp_s43,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_sharp_s44_c2,ES-MDA,repeat,44,fr_s_sharp_s44,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_sharp_s48_c2,ES-MDA,repeat,48,fr_s_sharp_s48,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_sharp_s49_c2,ES-MDA,repeat,49,fr_s_sharp_s49,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_standard_s42_c2,ES-MDA,repeat,42,fr_s_standard_s42,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_standard_s43_c2,ES-MDA,repeat,43,fr_s_standard_s43,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_standard_s44_c2,ES-MDA,repeat,44,fr_s_standard_s44,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_standard_s48_c2,ES-MDA,repeat,48,fr_s_standard_s48,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+es_s_standard_s49_c2,ES-MDA,repeat,49,fr_s_standard_s49,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+var_g_extreme_s42_lam20,4D-Var,repeat,42,fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. S2, Table S7"
+var_g_extreme_s42_lam5,4D-Var,repeat,42,fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. S2, Table S7"
+var_g_sharp_s42_lam20,4D-Var,repeat,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. S2, Table S7"
+var_g_sharp_s42_lam5,4D-Var,repeat,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. S2, Table S7"
+var_g_standard_s42_lam10,4D-Var,repeat,42,fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+var_g_standard_s42_lam100,4D-Var,repeat,42,fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Fig. S2
+var_s_extreme_s42_lam20,4D-Var,repeat,42,fr_s_extreme_s42,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. S2, Table S7"
+var_s_extreme_s42_lam5,4D-Var,repeat,42,fr_s_extreme_s42,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. S2, Table S7"
+var_s_sharp_s42_lam20,4D-Var,repeat,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. S2, Table S7"
+var_s_sharp_s42_lam5,4D-Var,repeat,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. S2, Table S7"
+fr_g_extreme_s42_delta0,FR-PINN,post_only,42,fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_g_extreme_s42_delta0.05,FR-PINN,post_only,42,fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_g_extreme_s42_delta0.2,FR-PINN,post_only,42,fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_g_flat_s42_delta0,FR-PINN,post_only,42,fr_g_flat_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_g_flat_s42_delta0.05,FR-PINN,post_only,42,fr_g_flat_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_g_flat_s42_delta0.2,FR-PINN,post_only,42,fr_g_flat_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_g_flat_s42_smoothing200,FR-PINN,post_only,42,fr_g_flat_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_g_flat_s42_smoothing400,FR-PINN,post_only,42,fr_g_flat_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_g_sharp_s42_delta0,FR-PINN,post_only,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_g_sharp_s42_delta0.05,FR-PINN,post_only,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_g_sharp_s42_delta0.2,FR-PINN,post_only,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_g_standard_s42_delta0,FR-PINN,post_only,42,fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_g_standard_s42_delta0.05,FR-PINN,post_only,42,fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_g_standard_s42_delta0.2,FR-PINN,post_only,42,fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S6"
+fr_s_extreme_s42_delta0,FR-PINN,post_only,42,fr_s_extreme_s42,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_s_extreme_s42_delta0.05,FR-PINN,post_only,42,fr_s_extreme_s42,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_s_extreme_s42_delta0.2,FR-PINN,post_only,42,fr_s_extreme_s42,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_s_flat_s42_delta0,FR-PINN,post_only,42,fr_s_flat_s42,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_s_flat_s42_delta0.05,FR-PINN,post_only,42,fr_s_flat_s42,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_s_flat_s42_delta0.2,FR-PINN,post_only,42,fr_s_flat_s42,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_s_flat_s42_smoothing200,FR-PINN,post_only,42,fr_s_flat_s42,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S5
+fr_s_flat_s42_smoothing400,FR-PINN,post_only,42,fr_s_flat_s42,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,Table S5
+fr_s_sharp_s42_delta0,FR-PINN,post_only,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_s_sharp_s42_delta0.05,FR-PINN,post_only,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_s_sharp_s42_delta0.2,FR-PINN,post_only,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_s_standard_s42_delta0,FR-PINN,post_only,42,fr_s_standard_s42,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_s_standard_s42_delta0.05,FR-PINN,post_only,42,fr_s_standard_s42,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_s_standard_s42_delta0.2,FR-PINN,post_only,42,fr_s_standard_s42,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Table S6
+fr_u2a_g_sharp_a015_s42,FR-PINN,post_only,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_u2a_g_sharp_a035_s42,FR-PINN,post_only,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_u2a_g_sharp_a0_s42,FR-PINN,post_only,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. S1, Table S5"
+fr_u2a_sq_sharp_a015_s42,FR-PINN,post_only,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S5
+fr_u2a_sq_sharp_a035_s42,FR-PINN,post_only,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S5
+fr_u2a_sq_sharp_a0_s42,FR-PINN,post_only,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,Table S5
+nsga_gaussian_extreme_s42,NSGA-II,search,42,fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_extreme_s43,NSGA-II,search,43,fr_g_extreme_s43,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_extreme_s44,NSGA-II,search,44,fr_g_extreme_s44,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_extreme_s48,NSGA-II,search,48,fr_g_extreme_s48,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_extreme_s49,NSGA-II,search,49,fr_g_extreme_s49,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_flat_s42,NSGA-II,search,42,fr_g_flat_s42,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_flat_s43,NSGA-II,search,43,fr_g_flat_s43,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_flat_s44,NSGA-II,search,44,fr_g_flat_s44,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_flat_s48,NSGA-II,search,48,fr_g_flat_s48,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_flat_s49,NSGA-II,search,49,fr_g_flat_s49,pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_sharp_s42,NSGA-II,search,42,fr_g_sharp_s42,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_sharp_s43,NSGA-II,search,43,fr_g_sharp_s43,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_sharp_s44,NSGA-II,search,44,fr_g_sharp_s44,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_sharp_s48,NSGA-II,search,48,fr_g_sharp_s48,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_sharp_s49,NSGA-II,search,49,fr_g_sharp_s49,pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_standard_s42,NSGA-II,search,42,fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_standard_s43,NSGA-II,search,43,fr_g_standard_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_standard_s44,NSGA-II,search,44,fr_g_standard_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_standard_s48,NSGA-II,search,48,fr_g_standard_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_gaussian_standard_s49,NSGA-II,search,49,fr_g_standard_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_extreme_s42,NSGA-II,search,42,fr_s_extreme_s42,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_extreme_s43,NSGA-II,search,43,fr_s_extreme_s43,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_extreme_s44,NSGA-II,search,44,fr_s_extreme_s44,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_extreme_s48,NSGA-II,search,48,fr_s_extreme_s48,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_extreme_s49,NSGA-II,search,49,fr_s_extreme_s49,pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_flat_s42,NSGA-II,search,42,fr_s_flat_s42,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_flat_s43,NSGA-II,search,43,fr_s_flat_s43,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_flat_s44,NSGA-II,search,44,fr_s_flat_s44,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_flat_s48,NSGA-II,search,48,fr_s_flat_s48,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_flat_s49,NSGA-II,search,49,fr_s_flat_s49,pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_sharp_s42,NSGA-II,search,42,fr_s_sharp_s42,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_sharp_s43,NSGA-II,search,43,fr_s_sharp_s43,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_sharp_s44,NSGA-II,search,44,fr_s_sharp_s44,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_sharp_s48,NSGA-II,search,48,fr_s_sharp_s48,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_sharp_s49,NSGA-II,search,49,fr_s_sharp_s49,pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_standard_s42,NSGA-II,search,42,fr_s_standard_s42,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_standard_s43,NSGA-II,search,43,fr_s_standard_s43,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_standard_s44,NSGA-II,search,44,fr_s_standard_s44,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_standard_s48,NSGA-II,search,48,fr_s_standard_s48,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+nsga_square_standard_s49,NSGA-II,search,49,fr_s_standard_s49,pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 6, Fig. S4, Table S8, Table S10"
+null_s42,FR-PINN,uniform,42,null_s42,truth.npy,"Fig. 8, Table S11, Section S4.2 (controls), Section S4.6 (five seeds)"
+null_s43,FR-PINN,uniform,43,null_s43,truth.npy,"Fig. 8, Table S11, Section S4.2 (controls), Section S4.6 (five seeds)"
+null_s44,FR-PINN,uniform,44,null_s44,truth.npy,"Fig. 8, Table S11, Section S4.2 (controls), Section S4.6 (five seeds)"
+null_s48,FR-PINN,uniform,48,null_s48,truth.npy,"Section S4.2 (controls), Section S4.6 (five seeds)"
+null_s49,FR-PINN,uniform,49,null_s49,truth.npy,"Section S4.2 (controls), Section S4.6 (five seeds)"
+high_fr_g_standard_s42,FR-PINN,higher_noise,42,high_fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11, Section S4.6 (five seeds)"
+high_fr_g_standard_s43,FR-PINN,higher_noise,43,high_fr_g_standard_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11, Section S4.6 (five seeds)"
+high_fr_g_standard_s44,FR-PINN,higher_noise,44,high_fr_g_standard_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11, Section S4.6 (five seeds)"
+high_fr_g_standard_s48,FR-PINN,higher_noise,48,high_fr_g_standard_s48,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Section S4.6 (five seeds)
+high_fr_g_standard_s49,FR-PINN,higher_noise,49,high_fr_g_standard_s49,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,Section S4.6 (five seeds)
+high_fr_g_extreme_s42,FR-PINN,higher_noise,42,high_fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11, Section S4.6 (five seeds)"
+high_fr_g_extreme_s43,FR-PINN,higher_noise,43,high_fr_g_extreme_s43,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11, Section S4.6 (five seeds)"
+high_fr_g_extreme_s44,FR-PINN,higher_noise,44,high_fr_g_extreme_s44,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11, Section S4.6 (five seeds)"
+high_fr_g_extreme_s48,FR-PINN,higher_noise,48,high_fr_g_extreme_s48,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Section S4.6 (five seeds)
+high_fr_g_extreme_s49,FR-PINN,higher_noise,49,high_fr_g_extreme_s49,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,Section S4.6 (five seeds)
+high_null_s42,FR-PINN,higher_noise,42,high_null_s42,truth.npy,"Fig. 8, Table S11, Section S4.6 (five seeds)"
+high_null_s43,FR-PINN,higher_noise,43,high_null_s43,truth.npy,"Fig. 8, Table S11, Section S4.6 (five seeds)"
+high_null_s44,FR-PINN,higher_noise,44,high_null_s44,truth.npy,"Fig. 8, Table S11, Section S4.6 (five seeds)"
+high_null_s48,FR-PINN,higher_noise,48,high_null_s48,truth.npy,Section S4.6 (five seeds)
+high_null_s49,FR-PINN,higher_noise,49,high_null_s49,truth.npy,Section S4.6 (five seeds)
+n20_fr_g_standard_s42,FR-PINN,higher_noise,42,n20_fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n20_fr_g_standard_s43,FR-PINN,higher_noise,43,n20_fr_g_standard_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n20_fr_g_standard_s44,FR-PINN,higher_noise,44,n20_fr_g_standard_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n20_fr_g_extreme_s42,FR-PINN,higher_noise,42,n20_fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n20_fr_g_extreme_s43,FR-PINN,higher_noise,43,n20_fr_g_extreme_s43,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n20_fr_g_extreme_s44,FR-PINN,higher_noise,44,n20_fr_g_extreme_s44,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n20_null_s42,FR-PINN,higher_noise,42,n20_null_s42,truth.npy,"Fig. 8, Table S11"
+n20_null_s43,FR-PINN,higher_noise,43,n20_null_s43,truth.npy,"Fig. 8, Table S11"
+n20_null_s44,FR-PINN,higher_noise,44,n20_null_s44,truth.npy,"Fig. 8, Table S11"
+n50_fr_g_standard_s42,FR-PINN,higher_noise,42,n50_fr_g_standard_s42,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n50_fr_g_standard_s43,FR-PINN,higher_noise,43,n50_fr_g_standard_s43,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n50_fr_g_standard_s44,FR-PINN,higher_noise,44,n50_fr_g_standard_s44,pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n50_fr_g_extreme_s42,FR-PINN,higher_noise,42,n50_fr_g_extreme_s42,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n50_fr_g_extreme_s43,FR-PINN,higher_noise,43,n50_fr_g_extreme_s43,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n50_fr_g_extreme_s44,FR-PINN,higher_noise,44,n50_fr_g_extreme_s44,pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy,"Fig. 8, Table S11"
+n50_null_s42,FR-PINN,higher_noise,42,n50_null_s42,truth.npy,"Fig. 8, Table S11"
+n50_null_s43,FR-PINN,higher_noise,43,n50_null_s43,truth.npy,"Fig. 8, Table S11"
+n50_null_s44,FR-PINN,higher_noise,44,n50_null_s44,truth.npy,"Fig. 8, Table S11"

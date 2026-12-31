@@ -1,0 +1,5 @@
+variable,window,unit,rmse,mae,NSE,KGE
+h,full,m,0.0285,0.0156,0.983,0.977
+h,pm3sigma,m,0.0602,0.0517,0.954,0.944
+Q,full,m3/s,0.312,0.211,0.989,0.97
+Q,pm3sigma,m3/s,0.565,0.446,0.967,0.943

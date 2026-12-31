@@ -1,0 +1,2 @@
+method,case,seed,rmse,mae,NSE,KGE,first_max_error_m,peak_abs_error
+FR-PINN,gaussian_standard,42,0.00425,0.00201,0.848,0.889,28.5,0.00788

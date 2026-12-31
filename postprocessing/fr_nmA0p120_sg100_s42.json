@@ -1,0 +1,21 @@
+{
+  "alpha": 0.25,
+  "threshold": 0.775,
+  "conc_pre": 0.8515213848496815,
+  "active": true,
+  "fit": false,
+  "smoothing": 300.0,
+  "delta": 0.1,
+  "projection": "tsvd",
+  "rcond": 0.0001,
+  "anchor_sha256": "019263082a5b967aef94e4899c75d6c0e2671492c4735e4842f83cbbc51b8f0b",
+  "observations_sha256": "d554bf7a3c6ca0570f5b681e94642b3029ac8c68a0e6cf5df3268b958ad6c59f",
+  "training_sha256": "2bdd16755e00e58b10d3fb6029029f0370e41d647993a773ddec479c2dac2519",
+  "kernel": {
+    "file": "kernel_37444611337038e509045444984abe74e303308711c794bad33c2f02c2e0385d.npz",
+    "sha256": "6ea0f008859c29c109a4a10d3907890341cef71c32d7d1454778a7aad605febb"
+  },
+  "rank": 362,
+  "max_weight": 56.1651108353573,
+  "projection_error": 0.003214972614156847
+}

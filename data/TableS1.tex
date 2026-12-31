@@ -1,0 +1,35 @@
+\begin{table}[H]
+  \caption{%
+    Key symbols for FR-PINN and anomaly recovery.
+  }
+  \label{tab:si_symbols}
+  \centering
+  \fontsize{8pt}{10.3pt}\selectfont
+  \begin{tabular*}{\linewidth}{@{}p{.24\linewidth}p{\dimexpr.76\linewidth-2\tabcolsep\relax}@{}}
+    \toprule
+    Symbol & Definition \\
+    \midrule
+    $q,\ Q$ & Unit discharge $hu$ (m$^2$~s$^{-1}$) and total discharge $Bhu$ (m$^3$~s$^{-1}$) \\
+    $n_b,\ n_a$ & Background roughness and local increment, $n=n_b+n_a$ \\
+    $A,\ x_c,\ \sigma$ & Peak increment, center (m) and scale (m). Square width is $4\sigma$. \\
+    \addlinespace[3pt]
+    $m,\ \mathbf B$ & Number of Fourier pairs ($m=64$) and frequency matrix for $(x/L,t/T)$ \\
+    $M,\ c_j,\ b_k$ & Number of RBF centers ($M=200$), center position (m) and basis width (m) \\
+    $\phi_{kj},\ w_{kj},\ \beta_0$ & Gaussian basis at $c_j$ with width $b_k$, its fitted weight and the shared bias \\
+    $\theta_s,\ \theta_p$ & Parameters of the state and roughness networks \\
+    $n_{\mathrm{ref}},\ \delta\mathbf n$ & Roughness at the start of Step~B and the change on the perturbation grid \\
+    $\mathbf K_h,\ \mathbf K_u$ & Window-averaged sensitivities of gauge depth and velocity to roughness \\
+    $\bar r_{v,sw}$ & Observed minus simulated mean of $v$ ($h$ or $u$) at station $s$ in window $w$ \\
+    $b_{v,sw}$ & Downstream correction to depth residuals ($b_{u,sw}=0$) \\
+    $\sigma_h,\ \sigma_u$ & Measurement error standard deviations for depth (m) and velocity (m~s$^{-1}$) \\
+    $\sigma_{\mathrm{eff},h},\ \sigma_{\mathrm{eff},u}$ & Scales for the depth and velocity residuals in the sensitivity loss \\
+    \addlinespace[3pt]
+    $d_j$ & Distance from $x_c$ to the nearest sine extremum of pair $j$ at $t=0$ (m) \\
+    $\Delta n_i$ & Change in roughness on removing unit $i$, $\hat n-\hat n_{-i}$ \\
+    $|\Delta x_c|$ & Absolute center error $|\hat x_c-x_c|$ (m) \\
+    $\hat a,\ a_{\mathrm{ref}}$ & Estimated peak increment and reference increment $\max_i n_i-n_b$ \\
+    $W_{\mathrm{eq}}$ & Area under the positive roughness increment divided by its maximum (m) \\
+    KGE & Kling--Gupta efficiency with the standard deviation ratio (Eq.~25) \\
+    \bottomrule
+  \end{tabular*}
+\end{table}

@@ -1,0 +1,5685 @@
+{
+  "defaults": {
+    "n_sensors": 9,
+    "loss_vol": true,
+    "loss_grad_time": true,
+    "adaptive_weights": true,
+    "rar": true,
+    "viscosity": false,
+    "ic": true,
+    "noise_level": 0.0,
+    "cycles": 3,
+    "epochs_per_step_A": 6000,
+    "epochs_per_step_B": 2000,
+    "w_tv_stepA": 0.0,
+    "huber_tv_eps": 0.05,
+    "n_bound_min": 0.03,
+    "n_bound_max": 0.25,
+    "es_patience": 5,
+    "es_delta": 0.03,
+    "es_min_epochs": 200,
+    "w_tv_w": 0.005,
+    "w_sparse_w": 0.001,
+    "n_rbf_centers": 200,
+    "noise_sigma_h": 0.003,
+    "noise_sigma_u": 0.01,
+    "grad_time_smooth_window": 0,
+    "denoise": false,
+    "noise_scope": "all",
+    "sealed": false,
+    "ic_mode": "background_oi",
+    "bg_num_cells": 2000,
+    "w_ic": 100.0,
+    "bc_mode": "boundary_station",
+    "proxy_tv_lam": 0.0,
+    "time_split": 1.0,
+    "w_group": 0.002,
+    "q_storage_corr": true,
+    "whiten_data": true
+  },
+  "truth_sha256": {
+    "pyclaw_solution_g_as_A0p020_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy": "5e8fbacd4de64d145f2589b65c4211105abb1d4a4f383746988d0d55facdec4c",
+    "pyclaw_solution_g_as_A0p020_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy": "2dc9f2d45ab4cff0cf00171f3f2bd67ea761bb97be87ac0208f994e18745d5ba",
+    "pyclaw_solution_g_as_A0p020_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "d68ee390d24285d54a51382ceb63ea526b3b466234250a26ca70a6168b191866",
+    "pyclaw_solution_g_as_A0p050_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy": "3a5fae781db41850d07920cb51ba5aef132444b00f0f21d9addfe0aa0079cb28",
+    "pyclaw_solution_g_as_A0p050_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy": "a1e32c02d8e3dc34ae537f2f57cdd5c9b17326c1639a3be6d41052fec848912c",
+    "pyclaw_solution_g_as_A0p050_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy": "831af58ce23ff78278186ea152d10a2493e14d3603148bd4cbd00da122b99432",
+    "pyclaw_solution_g_as_A0p050_mu6750p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "a8ac1eba178ae08a27e7c402f034c8ca17aabb811c379517f5b8485db1f5a410",
+    "pyclaw_solution_g_as_A0p050_mu7500p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "0a698e557c6008ec6bdd118ae99b4eb863ead2a1c95b2e1fdf9a325fb7db3ddb",
+    "pyclaw_solution_g_as_A0p050_mu8000p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "844fc47f3102f94b894275ffd86f2c2c2f984c07d4e8fcce97bffc55b0f52d5c",
+    "pyclaw_solution_g_as_A0p080_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy": "e6ccb63208ba883c1a7a68b57e9ce501e907c67368aa726ca45a6e3032b9c9c8",
+    "pyclaw_solution_g_as_A0p080_mu4200p00_sigma20m_T2h_hu_nx16000_dt10s.npy": "c35a805cdab3b531f152b4110f074a32f5899409aeb42b79ed9f150f016b6086",
+    "pyclaw_solution_g_as_A0p080_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "7d130393032174db7589a8b7c3abd2c6bdedab1bef11e0ce92a019f76ba61e81",
+    "pyclaw_solution_g_as_A0p120_mu4200p00_sigma1000m_T2h_hu_nx16000_dt10s.npy": "e8105f2de39f1acdf1193e49166ec701966ad8042e0189f1a0b5644e5da04836",
+    "pyclaw_solution_g_as_A0p120_mu4200p00_sigma100m_T2h_hu_nx16000_dt10s.npy": "3413f3a0ace5e024ab6bfd9ea4288e1d8578bca45a90f6e629361db6d809011a",
+    "pyclaw_solution_g_as_A0p120_mu4200p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "626a2c1c7a61eb431c6b8207af0d4922cb48de008cda83471adde978c5cacc19",
+    "pyclaw_solution_g_stdpos_A0p050_mu1000p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "0640fead19d21d8d47c76e5873c7c79ed6ce52b3e9f6acdcde75d4ddc49ed463",
+    "pyclaw_solution_g_stdpos_A0p050_mu1150p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "166cae29d033e1601998aa6370d6c6b5ca5ab8c73cce345264d2c65992c00792",
+    "pyclaw_solution_g_stdpos_A0p050_mu1400p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "4cf5fe9c56922ddf97397396a861f6169efe9c58b59a8cd714f2cb769bc49508",
+    "pyclaw_solution_g_stdpos_A0p050_mu2360p68_sigma300m_T2h_hu_nx16000_dt10s.npy": "8060ae1b8bad8485b435e5f710b4e798e67545d1f33e47e35f8dc5695609bd2f",
+    "pyclaw_solution_g_stdpos_A0p050_mu2500p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "6b93442b7769333eb4106989329ddc5e0180bdbe6c2866d7b2d48b565e6f5a9c",
+    "pyclaw_solution_g_stdpos_A0p050_mu3000p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "2c29d518add3c2c09535ae5f73e747ceb0af402d110777b87d33d92aecbae5b4",
+    "pyclaw_solution_g_stdpos_A0p050_mu4721p36_sigma300m_T2h_hu_nx16000_dt10s.npy": "2cba9f29f61d4050086c151b64ab7ad338db5c799c0f08ad6e6b17f7a6cf94c1",
+    "pyclaw_solution_g_stdpos_A0p050_mu500p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "18a97cd7b0b0a5562792145b308960a77cb62e3cd59607b4c498a5885a5608a9",
+    "pyclaw_solution_g_stdpos_A0p050_mu6180p34_sigma300m_T2h_hu_nx16000_dt10s.npy": "54dafb26e337bdada2609ff7be13d1c5362273d8612bc672474cfb75a1406609",
+    "pyclaw_solution_g_stdpos_A0p050_mu8541p02_sigma300m_T2h_hu_nx16000_dt10s.npy": "21fc8ae630bd7d3e4aaeb38471758e5ee325f0dabe09b9749061833dfcd96943",
+    "pyclaw_solution_g_stdpos_A0p050_mu8600p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "8514cf3b76d4f1dec080a7dda18e2af49777c977d1ed293a46bab7cd1783edee",
+    "pyclaw_solution_g_stdpos_A0p050_mu9000p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "c3d95ae338bb5c135809f0afce756496a848cfd53853de6bf4458f343f0834b8",
+    "pyclaw_solution_g_stdpos_A0p050_mu901p70_sigma300m_T2h_hu_nx16000_dt10s.npy": "099f4d5253b7b6aeb0d72eb1b52966868256eec8cb0280f187380f6392da9e1a",
+    "pyclaw_solution_g_stdpos_A0p050_mu9500p00_sigma300m_T2h_hu_nx16000_dt10s.npy": "38e3200f58807087f6a3706cf5a876770d188ef1562aa5ab38f8dc474823d095",
+    "pyclaw_solution_gaussian_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy": "16a9ac87f27e9513e330be9cc622323e2a23512230484ee303986eb5334f8d44",
+    "pyclaw_solution_gaussian_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy": "bac578293a0285c186892613f2bf39b5b1b0870958340418257efed726c4b749",
+    "pyclaw_solution_gaussian_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy": "5c684cc96bba6122eb7121f7c3999784376e35cb202e9796615a2fd16c758e6f",
+    "pyclaw_solution_gaussian_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy": "db3329376acaf8ff0f292404be281f08550f2cbb72aa7dd0179c5c49271ad299",
+    "pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy": "09d376ae94c07c8c24a518d711f87d55ba25127dcdd7a54e08710e276d35e816",
+    "pyclaw_solution_square_flat_A0p020_mu4200m_sigma1000m_T2h_hu_nx16000_dt10s.npy": "1a3ec98ab8e39498f582a6208eb475cc10ef9a3f6fefe46e765c2f6273b0bfc3",
+    "pyclaw_solution_square_sharp_A0p080_mu4200m_sigma100m_T2h_hu_nx16000_dt10s.npy": "785bf9670d855870148eedd611ef388737f8b76111db73c546259b89324d1f50",
+    "pyclaw_solution_square_standard_A0p050_mu4200m_sigma300m_T2h_hu_nx16000_dt10s.npy": "c579c6d31f1c072febe37a9d86049263ba57ac4f640930a6300353eac6c28819"
+  },
+  "training": {
+    "fwd_depth1_ffe_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "state_layers": 1,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth1_raw_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "state_layers": 1,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth2_ffe_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "state_layers": 2,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth2_raw_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "state_layers": 2,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth4_ffe_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "state_layers": 4,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth4_raw_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "state_layers": 4,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth1_raw_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "state_layers": 1,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth1_ffe_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "state_layers": 1,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth2_raw_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "state_layers": 2,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth2_ffe_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "state_layers": 2,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth4_raw_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "state_layers": 4,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth4_ffe_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "state_layers": 4,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth1_raw_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "state_layers": 1,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth1_ffe_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "state_layers": 1,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth2_raw_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "state_layers": 2,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth2_ffe_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "state_layers": 2,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth4_raw_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "state_layers": 4,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth4_ffe_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "state_layers": 4,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth1_raw_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "state_layers": 1,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth1_ffe_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "state_layers": 1,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth2_raw_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "state_layers": 2,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth2_ffe_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "state_layers": 2,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth4_raw_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "state_layers": 4,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth4_ffe_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "state_layers": 4,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth1_raw_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "state_layers": 1,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth1_ffe_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "state_layers": 1,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth2_raw_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "state_layers": 2,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth4_raw_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "state_layers": 4,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth2_ffe_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "state_layers": 2,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fwd_depth4_ffe_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "state_layers": 4,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "forward_truth": true,
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_g_extreme_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "extreme"
+    },
+    "fr_g_extreme_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "extreme"
+    },
+    "fr_g_extreme_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "extreme"
+    },
+    "fr_g_extreme_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "extreme"
+    },
+    "fr_g_extreme_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "extreme"
+    },
+    "fr_g_flat_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "flat"
+    },
+    "fr_g_flat_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "flat"
+    },
+    "fr_g_flat_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "flat"
+    },
+    "fr_g_flat_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "flat"
+    },
+    "fr_g_flat_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "flat"
+    },
+    "fr_g_sharp_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "sharp"
+    },
+    "fr_g_sharp_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "sharp"
+    },
+    "fr_g_sharp_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "sharp"
+    },
+    "fr_g_sharp_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "sharp"
+    },
+    "fr_g_sharp_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "sharp"
+    },
+    "fr_g_standard_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_g_standard_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_g_standard_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_g_standard_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_g_standard_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_s_extreme_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "extreme"
+    },
+    "fr_s_extreme_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "extreme"
+    },
+    "fr_s_extreme_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "extreme"
+    },
+    "fr_s_extreme_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "extreme"
+    },
+    "fr_s_extreme_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "extreme"
+    },
+    "fr_s_flat_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "flat"
+    },
+    "fr_s_flat_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "flat"
+    },
+    "fr_s_flat_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "flat"
+    },
+    "fr_s_flat_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "flat"
+    },
+    "fr_s_flat_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "flat"
+    },
+    "fr_s_sharp_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "sharp"
+    },
+    "fr_s_sharp_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "sharp"
+    },
+    "fr_s_sharp_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "sharp"
+    },
+    "fr_s_sharp_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "sharp"
+    },
+    "fr_s_sharp_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "sharp"
+    },
+    "fr_s_standard_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "standard"
+    },
+    "fr_s_standard_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "standard"
+    },
+    "fr_s_standard_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "standard"
+    },
+    "fr_s_standard_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "standard"
+    },
+    "fr_s_standard_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "standard"
+    },
+    "fr_posmu1000p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1000p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1000p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1000p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1000p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1150p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1150.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1150p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1150.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1150p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1150.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1150p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1150.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1150p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1150.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1400p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1400.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1400p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1400.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1400p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1400.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1400p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1400.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu1400p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          1400.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu2360p68_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          2360.68,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu2360p68_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          2360.68,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu2360p68_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          2360.68,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu2360p68_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          2360.68,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu2360p68_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          2360.68,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu2500p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          2500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu2500p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          2500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu2500p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          2500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu2500p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          2500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu2500p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          2500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu3000p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          3000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu3000p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          3000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu3000p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          3000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu3000p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          3000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu3000p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          3000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu4721p36_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4721.36,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu4721p36_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4721.36,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu4721p36_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4721.36,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu4721p36_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4721.36,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu4721p36_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4721.36,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu500p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu500p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu500p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu500p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu500p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu6180p34_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          6180.34,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu6180p34_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          6180.34,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu6180p34_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          6180.34,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu6180p34_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          6180.34,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu6180p34_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          6180.34,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu6750p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          6750.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu6750p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          6750.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu6750p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          6750.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu6750p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          6750.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu6750p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          6750.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu7500p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          7500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu7500p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          7500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu7500p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          7500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu7500p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          7500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu7500p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          7500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8000p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8000p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8000p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8000p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8000p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8541p02_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8541.02,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8541p02_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8541.02,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8541p02_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8541.02,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8541p02_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8541.02,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8541p02_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8541.02,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8600p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8600.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8600p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8600.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8600p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8600.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8600p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8600.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu8600p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          8600.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu9000p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          9000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu9000p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          9000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu9000p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          9000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu9000p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          9000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu9000p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          9000.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu901p70_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          901.7,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu901p70_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          901.7,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu901p70_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          901.7,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu901p70_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          901.7,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu901p70_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          901.7,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu9500p00_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          9500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu9500p00_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          9500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu9500p00_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          9500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu9500p00_s48": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 48,
+      "seed": 48,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          9500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_posmu9500p00_s49": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 49,
+      "seed": 49,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          9500.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_u2b_b_a001_g_std_s42": {
+      "cross_training": false,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_u2b_b_a010_g_std_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "MLP",
+      "noise_seed": 42,
+      "seed": 42,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_u2b_b_a100_g_std_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": false,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p020_sg100_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p020_sg100_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p020_sg100_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p020_sg20_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p020_sg20_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p020_sg20_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p020_sg300_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p020_sg300_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p020_sg300_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p050_sg1000_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p050_sg1000_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p050_sg1000_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p050_sg100_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p050_sg100_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p050_sg100_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p050_sg20_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p050_sg20_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p050_sg20_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p080_sg1000_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p080_sg1000_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p080_sg1000_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p080_sg20_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p080_sg20_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p080_sg20_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          20.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p080_sg300_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p080_sg300_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p080_sg300_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.08,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p120_sg1000_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p120_sg1000_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p120_sg1000_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p120_sg100_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p120_sg100_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p120_sg100_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          100.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p120_sg300_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p120_sg300_s43": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 43,
+      "seed": 43,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_nmA0p120_sg300_s44": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 44,
+      "seed": 44,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.12,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_u2a_g_flat_tv0_s42": {
+      "cross_training": true,
+      "w_tv": 0.0,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "flat"
+    },
+    "fr_u2a_g_flat_tv0p05_s42": {
+      "cross_training": true,
+      "w_tv": 0.05,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.02,
+          4200.0,
+          1000.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "flat"
+    },
+    "fr_u2a_g_std_kw10_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 10.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_u2a_g_std_kw1_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 1.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_u2a_g_std_kw20_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 20.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_u2a_g_std_tv0_s42": {
+      "cross_training": true,
+      "w_tv": 0.0,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_u2a_g_std_tv0p05_s42": {
+      "cross_training": true,
+      "w_tv": 0.05,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 5.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "gaussian",
+      "case": "standard"
+    },
+    "fr_u2a_sq_std_kw10_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 10.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "standard"
+    },
+    "fr_u2a_sq_std_kw1_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 1.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "standard"
+    },
+    "fr_u2a_sq_std_kw20_s42": {
+      "cross_training": true,
+      "w_tv": 0.005,
+      "fourier": true,
+      "param_net": "RBF-MS",
+      "noise_seed": 42,
+      "seed": 42,
+      "kernel_weight": 20.0,
+      "kernel_sigma_eff": 0.01,
+      "kernel_num_cells": 2000,
+      "kernel_nuisance": "ds2",
+      "kernel_numerical": true,
+      "kernel_num_spacing": 100.0,
+      "kernel_num_zone": [
+        2500.0,
+        6500.0
+      ],
+      "kernel_num_grid": "uniform",
+      "kernel_ds2_sigma": 0.03,
+      "physics_bumps": [
+        [
+          0.05,
+          4200.0,
+          300.0
+        ]
+      ],
+      "anomaly_type": "square",
+      "case": "standard"
+    }
+  }
+}

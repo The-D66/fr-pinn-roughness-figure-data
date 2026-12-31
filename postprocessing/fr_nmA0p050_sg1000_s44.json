@@ -1,0 +1,14 @@
+{
+  "alpha": 0.25,
+  "threshold": 0.775,
+  "conc_pre": 0.4726864144731521,
+  "active": false,
+  "fit": false,
+  "smoothing": 300.0,
+  "delta": 0.1,
+  "projection": "tsvd",
+  "rcond": 0.0001,
+  "anchor_sha256": "819e05619813ab4727ececcbd92daf9457333ed219ffe260858e3678b1f4a0a7",
+  "observations_sha256": "388d7434f51009ed4874cba56220ec21a318b25dc09da13bf40cf84c4e53968d",
+  "training_sha256": "63edd40b3efff868bf26ecba9bfe140e284440b16ca6d9b48c20a9aa14301e25"
+}

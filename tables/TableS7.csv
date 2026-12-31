@@ -1,0 +1,13 @@
+case,lambda_tv,NSE,first_max_error_m
+gaussian_sharp,5,0.505,132.0
+gaussian_sharp,10,0.543,152.0
+gaussian_sharp,20,0.582,112.0
+gaussian_extreme,5,-0.034,112.0
+gaussian_extreme,10,-0.019,72.0
+gaussian_extreme,20,-0.006,72.0
+square_sharp,5,0.513,132.0
+square_sharp,10,0.558,152.0
+square_sharp,20,0.601,92.0
+square_extreme,5,-0.067,152.0
+square_extreme,10,-0.024,132.0
+square_extreme,20,-0.018,92.0

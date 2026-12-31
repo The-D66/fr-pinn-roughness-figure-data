@@ -1,0 +1,30 @@
+{
+  "data_path": "pyclaw_solution_square_extreme_A0p120_mu4200m_sigma20m_T2h_hu_nx16000_dt10s.npy",
+  "n_sensors": 11,
+  "layout": [
+    0,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    7000,
+    8000,
+    9000,
+    10000
+  ],
+  "obs_mode": "h+u",
+  "da_nx": 2000,
+  "da_n_ctrl": 400,
+  "noise_sigma_h": 0.003,
+  "noise_sigma_u": 0.01,
+  "noise_seed": 44,
+  "seed": 44,
+  "da_sigma_h": 0.003,
+  "da_sigma_u": 0.01,
+  "da_bc_mode": "boundary_station",
+  "da_inputs_npz": "observations/fr_s_extreme_s44.npz",
+  "da_boundary_obs": true,
+  "da_prior_corr_sigma": 2.0
+}

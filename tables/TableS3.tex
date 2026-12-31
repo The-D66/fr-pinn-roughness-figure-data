@@ -1,0 +1,17 @@
+\begin{table}[H]
+  \caption{%
+    Inversion settings for the eight cases in Figure~6.
+  }
+  \label{tab:si_baselines}
+  \centering\footnotesize
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllr@{}}
+    \toprule
+    Method & Roughness parameters & Updates per run & Runs per case \\
+    \midrule
+    FR-PINN & 600 RBF weights + 1 bias & $3\times(6{,}000+2{,}000)+100$ & 5 \\
+    4D-Var & 400 control points & 3 loops, up to 300 per loop & 5 \\
+    ES-MDA & 400 control points & 8 rounds, 100 members & 5 \\
+    NSGA-II & 201 grid values & 100 generations, 100 candidates & 5 \\
+    \bottomrule
+  \end{tabular*}
+\end{table}

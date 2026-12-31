@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the corresponding FR-PINN article."
+title: "FR-PINN: Synthetic gauge records, inversion results, model weights, and code for diagnosing localized roughness anomalies"
+type: software
+repository-code: "https://github.com/The-D66/fr-pinn-roughness-figure-data"
+authors:
+  - family-names: Jing
+    given-names: Xiang
+  - family-names: Zhang
+    given-names: Zhao
+  - family-names: Dou
+    given-names: Yanhong
+  - family-names: Hou
+    given-names: Qingzhi
+  - family-names: Liu
+    given-names: Zhaowei
+  - family-names: Li
+    given-names: Hanyuan
+  - family-names: Wang
+    given-names: Hao
+keywords:
+  - hydraulic inverse problems
+  - Manning roughness
+  - open-channel flow
+  - physics-informed neural networks

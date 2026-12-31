@@ -1,0 +1,5 @@
+case,peak_increment,sigma_m,square_start_km,square_end_km,width_m
+flat,0.02,1000,2.2,6.2,4000
+standard,0.05,300,3.6,4.8,1200
+sharp,0.08,100,4.0,4.4,400
+extreme,0.12,20,4.16,4.24,80

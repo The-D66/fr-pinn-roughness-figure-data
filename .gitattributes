@@ -1,0 +1,9 @@
+# Keep the published hashes valid on checkout, including the original CSV line endings.
+* text=auto eol=lf
+*.csv -text whitespace=cr-at-eol
+*.npy binary
+*.npz binary
+*.pdf binary
+*.png binary
+*.gz binary
+*.zip binary

@@ -1,0 +1,282 @@
+{
+  "nsga_gaussian_standard_s42": {
+    "seed": 42,
+    "sha256": "050391b35b4567b85995e42f05c7e2a7f33c12ba205e218de7a347eb70a19270",
+    "case": "gaussian_standard",
+    "truth_sha256": "16a9ac87f27e9513e330be9cc622323e2a23512230484ee303986eb5334f8d44",
+    "paired": "g_standard_s42"
+  },
+  "nsga_square_standard_s42": {
+    "seed": 42,
+    "sha256": "6bdbaa21f760b080e866b333aa79f5dde0a46873d5e171cdb0c3e71001590f89",
+    "case": "square_standard",
+    "truth_sha256": "c579c6d31f1c072febe37a9d86049263ba57ac4f640930a6300353eac6c28819",
+    "paired": "s_standard_s42"
+  },
+  "nsga_gaussian_sharp_s42": {
+    "seed": 42,
+    "sha256": "8438e68219f45f7b4a9d29e4e21930e9a9dfa74543191f9599d563bb049918d9",
+    "case": "gaussian_sharp",
+    "truth_sha256": "db3329376acaf8ff0f292404be281f08550f2cbb72aa7dd0179c5c49271ad299",
+    "paired": "g_sharp_s42"
+  },
+  "nsga_square_sharp_s42": {
+    "seed": 42,
+    "sha256": "b944c6d8924606a60d594c58bab99363717a0e3b942d276f1380ded1b71a6b22",
+    "case": "square_sharp",
+    "truth_sha256": "785bf9670d855870148eedd611ef388737f8b76111db73c546259b89324d1f50",
+    "paired": "s_sharp_s42"
+  },
+  "nsga_gaussian_flat_s42": {
+    "seed": 42,
+    "sha256": "81d02222e58991e89651e0b5d6ae8836366d157dfb1982f61cfdc46117f678cc",
+    "case": "gaussian_flat",
+    "truth_sha256": "5c684cc96bba6122eb7121f7c3999784376e35cb202e9796615a2fd16c758e6f",
+    "paired": "g_flat_s42"
+  },
+  "nsga_square_flat_s42": {
+    "seed": 42,
+    "sha256": "2d87c7839e0c3af1585162f0d16dafbcb00427465c18fb202c499985c306b0b5",
+    "case": "square_flat",
+    "truth_sha256": "1a3ec98ab8e39498f582a6208eb475cc10ef9a3f6fefe46e765c2f6273b0bfc3",
+    "paired": "s_flat_s42"
+  },
+  "nsga_gaussian_extreme_s42": {
+    "seed": 42,
+    "sha256": "d73067150756423783e2b74f4612d8c913013d05f5067e26529c8b49af3b0e02",
+    "case": "gaussian_extreme",
+    "truth_sha256": "bac578293a0285c186892613f2bf39b5b1b0870958340418257efed726c4b749",
+    "paired": "g_extreme_s42"
+  },
+  "nsga_square_extreme_s42": {
+    "seed": 42,
+    "sha256": "689b38b4f0e96034ec410735dfa6c1863b7e06d62f80383544c9d9462e645deb",
+    "case": "square_extreme",
+    "truth_sha256": "09d376ae94c07c8c24a518d711f87d55ba25127dcdd7a54e08710e276d35e816",
+    "paired": "s_extreme_s42"
+  },
+  "nsga_gaussian_standard_s43": {
+    "seed": 43,
+    "sha256": "38b3380dd5a75c3d5ce1c213a57d232167c824792f9d6b9558b186539a3b8949",
+    "case": "gaussian_standard",
+    "truth_sha256": "16a9ac87f27e9513e330be9cc622323e2a23512230484ee303986eb5334f8d44",
+    "paired": "g_standard_s43"
+  },
+  "nsga_square_standard_s43": {
+    "seed": 43,
+    "sha256": "7306d074d084de712aeca0cb553e5150d8721f887c6bbea0872f4fee3fc00ed4",
+    "case": "square_standard",
+    "truth_sha256": "c579c6d31f1c072febe37a9d86049263ba57ac4f640930a6300353eac6c28819",
+    "paired": "s_standard_s43"
+  },
+  "nsga_gaussian_sharp_s43": {
+    "seed": 43,
+    "sha256": "12e19750c7cdfbac72362d2c926bfc605bec0f92a968e6b4a771c98414a82fb9",
+    "case": "gaussian_sharp",
+    "truth_sha256": "db3329376acaf8ff0f292404be281f08550f2cbb72aa7dd0179c5c49271ad299",
+    "paired": "g_sharp_s43"
+  },
+  "nsga_square_sharp_s43": {
+    "seed": 43,
+    "sha256": "0ac24e70276c568cf63a9fbaa90d8f6588d017d73f9b949f8c9d00eb84eb9107",
+    "case": "square_sharp",
+    "truth_sha256": "785bf9670d855870148eedd611ef388737f8b76111db73c546259b89324d1f50",
+    "paired": "s_sharp_s43"
+  },
+  "nsga_gaussian_flat_s43": {
+    "seed": 43,
+    "sha256": "5ac0b27717b446c9708483d7951d58eea2dd42bf6eb0671afa2c0037e2396b37",
+    "case": "gaussian_flat",
+    "truth_sha256": "5c684cc96bba6122eb7121f7c3999784376e35cb202e9796615a2fd16c758e6f",
+    "paired": "g_flat_s43"
+  },
+  "nsga_square_flat_s43": {
+    "seed": 43,
+    "sha256": "525e51bef853cc93577135e33a98cfdb99cf33cc82e1a70aecabf6c0735c97ea",
+    "case": "square_flat",
+    "truth_sha256": "1a3ec98ab8e39498f582a6208eb475cc10ef9a3f6fefe46e765c2f6273b0bfc3",
+    "paired": "s_flat_s43"
+  },
+  "nsga_gaussian_extreme_s43": {
+    "seed": 43,
+    "sha256": "0020bb9e70823d289a3df88b15390421ad53545ab2805b5d817f4f7e794ebb70",
+    "case": "gaussian_extreme",
+    "truth_sha256": "bac578293a0285c186892613f2bf39b5b1b0870958340418257efed726c4b749",
+    "paired": "g_extreme_s43"
+  },
+  "nsga_square_extreme_s43": {
+    "seed": 43,
+    "sha256": "792dddf99f8866adbe4142e2992569ade7f59018418e25ac12e2bfb7c3c32bcd",
+    "case": "square_extreme",
+    "truth_sha256": "09d376ae94c07c8c24a518d711f87d55ba25127dcdd7a54e08710e276d35e816",
+    "paired": "s_extreme_s43"
+  },
+  "nsga_gaussian_standard_s44": {
+    "seed": 44,
+    "sha256": "9266801d1e2d230167a20657ef385aa3579f5b370524787935af1a4f86f3bff8",
+    "case": "gaussian_standard",
+    "truth_sha256": "16a9ac87f27e9513e330be9cc622323e2a23512230484ee303986eb5334f8d44",
+    "paired": "g_standard_s44"
+  },
+  "nsga_square_standard_s44": {
+    "seed": 44,
+    "sha256": "33564a00f3863dab151ff9ad4d12b134e9dde2107bdbf3ac96e6514965b5bded",
+    "case": "square_standard",
+    "truth_sha256": "c579c6d31f1c072febe37a9d86049263ba57ac4f640930a6300353eac6c28819",
+    "paired": "s_standard_s44"
+  },
+  "nsga_gaussian_sharp_s44": {
+    "seed": 44,
+    "sha256": "d88cd04d2cac0506b755b38ee909e0ec8f9dd8ec7f75cc63ba953bf23055d283",
+    "case": "gaussian_sharp",
+    "truth_sha256": "db3329376acaf8ff0f292404be281f08550f2cbb72aa7dd0179c5c49271ad299",
+    "paired": "g_sharp_s44"
+  },
+  "nsga_square_sharp_s44": {
+    "seed": 44,
+    "sha256": "6cc38d81dbe64ec0819e54be5df4ac3c18fd32a66a8c74ddcfddc85ccad107f6",
+    "case": "square_sharp",
+    "truth_sha256": "785bf9670d855870148eedd611ef388737f8b76111db73c546259b89324d1f50",
+    "paired": "s_sharp_s44"
+  },
+  "nsga_gaussian_flat_s44": {
+    "seed": 44,
+    "sha256": "d1f02dc765f8f8083e791af1b64c175673099b0dcf3093fd2fb0288f53fe855f",
+    "case": "gaussian_flat",
+    "truth_sha256": "5c684cc96bba6122eb7121f7c3999784376e35cb202e9796615a2fd16c758e6f",
+    "paired": "g_flat_s44"
+  },
+  "nsga_square_flat_s44": {
+    "seed": 44,
+    "sha256": "15771a798d9081ba7f45b4f8d3714440ce058b5d72aa407e36c431d9078748a0",
+    "case": "square_flat",
+    "truth_sha256": "1a3ec98ab8e39498f582a6208eb475cc10ef9a3f6fefe46e765c2f6273b0bfc3",
+    "paired": "s_flat_s44"
+  },
+  "nsga_gaussian_extreme_s44": {
+    "seed": 44,
+    "sha256": "f3612f7c1d851b0a2a03c915e93ee1017d3b1247d79fc99c369e6043d0bc04e5",
+    "case": "gaussian_extreme",
+    "truth_sha256": "bac578293a0285c186892613f2bf39b5b1b0870958340418257efed726c4b749",
+    "paired": "g_extreme_s44"
+  },
+  "nsga_square_extreme_s44": {
+    "seed": 44,
+    "sha256": "61ae63092eabbd0f5a053f583d2bb005b8110469f9582d9012f4a9bd3b5921b4",
+    "case": "square_extreme",
+    "truth_sha256": "09d376ae94c07c8c24a518d711f87d55ba25127dcdd7a54e08710e276d35e816",
+    "paired": "s_extreme_s44"
+  },
+  "nsga_gaussian_standard_s48": {
+    "seed": 48,
+    "sha256": "48435aa171009378b6d3d4d9ffefa7c400ca7e947cdd501cc2fcff9d3b580f77",
+    "case": "gaussian_standard",
+    "truth_sha256": "16a9ac87f27e9513e330be9cc622323e2a23512230484ee303986eb5334f8d44",
+    "paired": "g_standard_s48"
+  },
+  "nsga_square_standard_s48": {
+    "seed": 48,
+    "sha256": "6bd788f7c99ff85484f68a8f49b338b41ca9cbea9cd00af03eb77b0c787ae358",
+    "case": "square_standard",
+    "truth_sha256": "c579c6d31f1c072febe37a9d86049263ba57ac4f640930a6300353eac6c28819",
+    "paired": "s_standard_s48"
+  },
+  "nsga_gaussian_sharp_s48": {
+    "seed": 48,
+    "sha256": "920d69c0533286c3bdf995f8661b25545ee4ec834e24e9c32be9ea86d73886de",
+    "case": "gaussian_sharp",
+    "truth_sha256": "db3329376acaf8ff0f292404be281f08550f2cbb72aa7dd0179c5c49271ad299",
+    "paired": "g_sharp_s48"
+  },
+  "nsga_square_sharp_s48": {
+    "seed": 48,
+    "sha256": "5f9402e3c67df3d8fb8196d7e8b033682b0d67b06aa715109d96c5be53cf231b",
+    "case": "square_sharp",
+    "truth_sha256": "785bf9670d855870148eedd611ef388737f8b76111db73c546259b89324d1f50",
+    "paired": "s_sharp_s48"
+  },
+  "nsga_gaussian_flat_s48": {
+    "seed": 48,
+    "sha256": "76273dc467a044fe407244198a7cb94208c9531e67a1ea6c5be922dabeae210b",
+    "case": "gaussian_flat",
+    "truth_sha256": "5c684cc96bba6122eb7121f7c3999784376e35cb202e9796615a2fd16c758e6f",
+    "paired": "g_flat_s48"
+  },
+  "nsga_square_flat_s48": {
+    "seed": 48,
+    "sha256": "fa8cab828ba4f962de71a59d7d302e67d271e9a7e9e47a370be4548ee785bea4",
+    "case": "square_flat",
+    "truth_sha256": "1a3ec98ab8e39498f582a6208eb475cc10ef9a3f6fefe46e765c2f6273b0bfc3",
+    "paired": "s_flat_s48"
+  },
+  "nsga_gaussian_extreme_s48": {
+    "seed": 48,
+    "sha256": "25e2fa035d143bfc83b3407a8d11d02e0df6d27a08c6b662cafd04bfea028c66",
+    "case": "gaussian_extreme",
+    "truth_sha256": "bac578293a0285c186892613f2bf39b5b1b0870958340418257efed726c4b749",
+    "paired": "g_extreme_s48"
+  },
+  "nsga_square_extreme_s48": {
+    "seed": 48,
+    "sha256": "d56b8bf3d87086950d61af3c10220d8f0603f5f5be0a726f67cf9f067d3f84e9",
+    "case": "square_extreme",
+    "truth_sha256": "09d376ae94c07c8c24a518d711f87d55ba25127dcdd7a54e08710e276d35e816",
+    "paired": "s_extreme_s48"
+  },
+  "nsga_gaussian_standard_s49": {
+    "seed": 49,
+    "sha256": "de25be672ccafd663dda31d1a2914707f5865ec5fc530cb45342eb738882d73d",
+    "case": "gaussian_standard",
+    "truth_sha256": "16a9ac87f27e9513e330be9cc622323e2a23512230484ee303986eb5334f8d44",
+    "paired": "g_standard_s49"
+  },
+  "nsga_square_standard_s49": {
+    "seed": 49,
+    "sha256": "306ce5c387ec5eb2b7c43ffdb0ee620d69ae702e2cce59d4329e7bf330877b16",
+    "case": "square_standard",
+    "truth_sha256": "c579c6d31f1c072febe37a9d86049263ba57ac4f640930a6300353eac6c28819",
+    "paired": "s_standard_s49"
+  },
+  "nsga_gaussian_sharp_s49": {
+    "seed": 49,
+    "sha256": "bc36be28b27a7c89b814f459da9a542a737ca4eb35da75c06836378312935efb",
+    "case": "gaussian_sharp",
+    "truth_sha256": "db3329376acaf8ff0f292404be281f08550f2cbb72aa7dd0179c5c49271ad299",
+    "paired": "g_sharp_s49"
+  },
+  "nsga_square_sharp_s49": {
+    "seed": 49,
+    "sha256": "ab3173d16d63e9ebc0d3f9eca548a95b79e9f53e05e9bc16d47b20bb09040af5",
+    "case": "square_sharp",
+    "truth_sha256": "785bf9670d855870148eedd611ef388737f8b76111db73c546259b89324d1f50",
+    "paired": "s_sharp_s49"
+  },
+  "nsga_gaussian_flat_s49": {
+    "seed": 49,
+    "sha256": "4af0bc62d55d60a74158688054516c42a2ff7e046697dec810c832ea0488f903",
+    "case": "gaussian_flat",
+    "truth_sha256": "5c684cc96bba6122eb7121f7c3999784376e35cb202e9796615a2fd16c758e6f",
+    "paired": "g_flat_s49"
+  },
+  "nsga_square_flat_s49": {
+    "seed": 49,
+    "sha256": "0317e999c625be0ed7600bfd86f743737c6e202c022e08e9601b0efd4ec3f04a",
+    "case": "square_flat",
+    "truth_sha256": "1a3ec98ab8e39498f582a6208eb475cc10ef9a3f6fefe46e765c2f6273b0bfc3",
+    "paired": "s_flat_s49"
+  },
+  "nsga_gaussian_extreme_s49": {
+    "seed": 49,
+    "sha256": "000104596153e612fea5fa9d12eac15234f343ae198a8517062a9fa8133a0764",
+    "case": "gaussian_extreme",
+    "truth_sha256": "bac578293a0285c186892613f2bf39b5b1b0870958340418257efed726c4b749",
+    "paired": "g_extreme_s49"
+  },
+  "nsga_square_extreme_s49": {
+    "seed": 49,
+    "sha256": "33daa626b4dcf15cdb24273d3204b3a9d242fac9882b6b0ddee5284d43aefea4",
+    "case": "square_extreme",
+    "truth_sha256": "09d376ae94c07c8c24a518d711f87d55ba25127dcdd7a54e08710e276d35e816",
+    "paired": "s_extreme_s49"
+  }
+}

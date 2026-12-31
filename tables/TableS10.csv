@@ -1,0 +1,5 @@
+method,before,after,count,benchmark
+FR-PINN,0.619,0.672,15,0.722
+4D-Var,0.549,0.552,10,0.552
+ES-MDA,0.472,0.462,40,0.462
+NSGA-II,0.304,0.525,38,0.304

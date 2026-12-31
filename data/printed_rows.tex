@@ -1,0 +1,67 @@
+%<*scoresTable>
+  \begin{tabular}{@{}llrrrrr@{}}
+    \toprule
+    Case               & Method  & NSE              & KGE              & RMSE                      & Peak-amplitude   & Mean absolute    \\
+                       &         &                  &                  & ($10^{-3}$~s\,m$^{-1/3}$) & accuracy         & center error (m) \\
+    \midrule
+    Gaussian, Flat     & FR-PINN & $0.948$          & $0.865$          & $1.530$                   & $\mathbf{0.956}$ & $43.7$           \\
+                       & 4D-Var  & $\mathbf{0.974}$ & $\mathbf{0.889}$ & $\mathbf{1.088}$          & $0.896$          & $\mathbf{7.1}$  \\
+                       & ES-MDA  & $0.845$          & $0.743$          & $2.665$                   & $0.769$          & $278.2$          \\
+                       & NSGA-II & $0.475$          & $0.746$          & $4.877$                   & $-0.512$         & $54.7$          \\
+    \addlinespace[2pt]
+    Gaussian, Standard & FR-PINN & $0.836$ & $\mathbf{0.887}$ & $4.405$          & $0.833$          & $\mathbf{28.5}$  \\
+                       & 4D-Var  & $\mathbf{0.855}$          & $0.886$          & $\mathbf{4.145}$                   & $\mathbf{0.877}$ & $135.9$          \\
+                       & ES-MDA  & $0.731$          & $0.600$          & $5.647$                   & $0.515$          & $71.7$           \\
+                       & NSGA-II & $0.657$          & $0.822$          & $6.363$                   & $0.111$          & $77.8$          \\
+    \addlinespace[2pt]
+    Gaussian, Sharp    & FR-PINN & $\mathbf{0.946}$ & $\mathbf{0.912}$ & $\mathbf{2.413}$          & $\mathbf{0.856}$ & $\mathbf{19.6}$  \\
+                       & 4D-Var  & $0.543$          & $0.756$          & $7.063$                   & $0.802$          & $147.9$          \\
+                       & ES-MDA  & $0.392$          & $0.458$          & $8.146$                   & $0.313$          & $39.7$           \\
+                       & NSGA-II & $0.556$          & $0.774$          & $6.877$                   & $0.792$          & $35.0$          \\
+    \addlinespace[2pt]
+    Gaussian, Extreme  & FR-PINN & $\mathbf{0.293}$ & $\mathbf{0.480}$ & $\mathbf{5.978}$          & $0.328$          & $\mathbf{16.4}$  \\
+                       & 4D-Var  & $-0.019$         & $0.268$          & $7.181$                   & $0.228$          & $103.8$           \\
+                       & ES-MDA  & $0.028$          & $0.122$          & $7.012$                   & $0.124$          & $\mathbf{16.4}$           \\
+                       & NSGA-II & $-0.200$         & $0.216$          & $7.778$                   & $\mathbf{0.484}$ & $87.1$           \\
+    \midrule
+    Square, Flat       & FR-PINN & $0.866$          & $\mathbf{0.866}$ & $3.583$                   & $0.888$          & $\mathbf{7.1}$   \\
+                       & 4D-Var  & $\mathbf{0.875}$ & $0.842$          & $\mathbf{3.460}$          & $\mathbf{0.966}$ & $130.7$          \\
+                       & ES-MDA  & $0.708$          & $0.661$          & $5.294$                   & $0.891$          & $244.1$          \\
+                       & NSGA-II & $0.219$          & $0.637$          & $8.641$                   & $-1.611$         & $126.4$          \\
+    \addlinespace[2pt]
+    Square, Standard   & FR-PINN & $\mathbf{0.748}$ & $0.678$          & $\mathbf{8.159}$          & $\mathbf{0.858}$ & $\mathbf{24.4}$  \\
+                       & 4D-Var  & $0.658$          & $\mathbf{0.716}$ & $9.505$                   & $0.528$          & $115.8$          \\
+                       & ES-MDA  & $0.548$          & $0.472$          & $10.921$                  & $0.616$          & $111.8$          \\
+                       & NSGA-II & $0.492$          & $0.673$          & $11.541$                  & $-0.123$         & $102.5$          \\
+    \addlinespace[2pt]
+    Square, Sharp      & FR-PINN & $\mathbf{0.820}$ & $\mathbf{0.884}$ & $\mathbf{6.643}$          & $\mathbf{0.671}$          & $71.7$  \\
+                       & 4D-Var  & $0.556$          & $0.771$          & $10.444$                  & $0.629$ & $147.9$          \\
+                       & ES-MDA  & $0.412$          & $0.440$          & $12.020$                  & $0.440$          & $\mathbf{67.7}$           \\
+                       & NSGA-II & $0.554$          & $0.767$          & $10.470$                   & $0.392$          & $74.5$          \\
+    \addlinespace[2pt]
+    Square, Extreme    & FR-PINN & $\mathbf{0.314}$ & $\mathbf{0.531}$ & $\mathbf{8.853}$          & $0.485$          & $\mathbf{10.3}$  \\
+                       & 4D-Var  & $-0.025$         & $0.334$          & $10.821$                  & $0.422$          & $135.9$          \\
+                       & ES-MDA  & $0.034$          & $0.145$          & $10.509$                  & $0.177$          & $23.6$           \\
+                       & NSGA-II & $-0.323$         & $0.216$          & $12.245$                  & $\mathbf{0.643}$ & $138.6$          \\
+    \midrule
+    Across-case mean   & FR-PINN & $0.722$          & $0.763$          & $5.196$                   & $0.734$          & $27.7$           \\
+                       & 4D-Var  & $0.552$          & $0.683$          & $6.713$                   & $0.668$          & $115.6$          \\
+                       & ES-MDA  & $0.462$          & $0.455$          & $7.777$                   & $0.481$          & $106.7$          \\
+                       & NSGA-II & $0.304$          & $0.606$          & $8.599$                   & $0.022$          & $87.1$          \\
+    \bottomrule
+  \end{tabular}
+  %</scoresTable>
+%<*gaussianMatrix>
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+    \toprule
+    Scale $\sigma$ (m) & \multicolumn{2}{c}{20} & \multicolumn{2}{c}{100} & \multicolumn{2}{c}{300} & \multicolumn{2}{c}{1,000} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+    $A$ (s~m$^{-1/3}$) & Error (m) & Ratio & Error (m) & Ratio & Error (m) & Ratio & Error (m) & Ratio \\
+    \midrule
+    0.02 & 8.4 & 13.09 & 8.4 & 2.91 & 28.5 & 0.96 & 68.5 & 0.67 \\
+    0.05 & 8.4 & 16.49 & 8.4 & 1.54 & 28.5 & 0.86 & 29.5 & 0.59 \\
+    0.08 & 8.4 & 13.02 & 38.3 & 1.46 & 8.4 & 0.89 & 31.7 & 0.87 \\
+    0.12 & 15.1 & 7.35 & 71.7 & 1.45 & 45.0 & 0.89 & 31.7 & 0.82 \\
+    \bottomrule
+  \end{tabular*}
+%</gaussianMatrix>

@@ -1,0 +1,13 @@
+case,sigma_h_mm,sigma_u_m_s,nse,center_error_m,peak_error_pct,alarms,runs
+Standard Gaussian,3,0.010,0.836,28.5,16.6,3,3
+Standard Gaussian,10,0.030,0.836,28.5,16.4,3,3
+Standard Gaussian,20,0.040,0.821,28.5,17.8,3,3
+Standard Gaussian,50,0.050,0.840,15.1,23.7,3,3
+Extreme Gaussian,3,0.010,0.293,15.1,67.2,3,3
+Extreme Gaussian,10,0.030,0.176,22.8,75.4,2,3
+Extreme Gaussian,20,0.040,0.200,37.3,73.2,2,3
+Extreme Gaussian,50,0.050,0.179,30.6,76.0,2,3
+Uniform,3,0.010,,,,0,3
+Uniform,10,0.030,,,,0,3
+Uniform,20,0.040,,,,0,3
+Uniform,50,0.050,,,,0,3
