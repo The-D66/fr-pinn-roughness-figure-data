@@ -1,5 +1,5 @@
 # Tested on CPython 3.11.13, macOS arm64. Install a PyTorch build for your device.
 -r requirements-figures.txt
-torch==2.11.0
+torch==2.13.0
 pymoo==0.6.2
 clawpack==5.14.0
